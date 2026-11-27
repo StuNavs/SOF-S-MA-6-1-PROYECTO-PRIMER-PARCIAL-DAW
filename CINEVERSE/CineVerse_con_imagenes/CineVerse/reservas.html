@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Reservas | CineVerse</title><meta name="description" content="Cartelera de cine interactiva, proyecto académico."><link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="reservas">
+<header class="header">
+<div class="nav-wrap"><a class="brand" href="index.html"><span class="brand-icon">▶</span>Cine<span>Verse</span></a><button id="menu" class="icon-btn menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<nav id="nav" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="cartelera.html">Cartelera</a><a href="reservas.html" aria-current="page">Reservas</a><a href="favoritos.html">Favoritos</a><a href="contacto.html">Contacto</a>
+</nav><button id="tema" class="icon-btn" aria-label="Cambiar tema" title="Cambiar tema">☀</button>
+</div>
+</header>
+<main>
+<section class="wrap section page-top"><span class="eyebrow">ELIGE TU BUTACA</span>
+<h1>Reserva tu función</h1>
+<p class="lead">Selecciona una película, el horario y tus asientos. No se realizan cobros.</p>
+<div class="reservation-layout">
+<div>
+<section class="panel">
+<h2>1. Función</h2>
+<div class="form-grid">
+<div><label for="pelicula">Película</label><select id="pelicula"></select>
+</div>
+<div><label for="fecha">Fecha</label><input id="fecha" type="date" required>
+</div>
+<div><label for="hora">Horario</label><select id="hora"></select>
+</div>
+</div>
+</section>
+<section class="panel">
+<h2>2. Asientos</h2>
+<div class="screen">PANTALLA</div>
+<div class="seat-map" id="asientos" aria-label="Mapa de asientos">
+</div>
+<div class="legend"><span><i></i>Disponible</span><span><i class="selected"></i>Seleccionado</span><span><i class="occupied"></i>Ocupado</span>
+</div>
+<p class="meta">Máximo 6 asientos por reserva.</p>
+</section>
+</div>
+<aside class="panel summary">
+<h2>Tu reserva</h2>
+<div class="summary-movie"><img id="res-poster" alt="Póster de la película">
+<div>
+<h3 id="res-titulo">
+</h3>
+<p id="res-funcion" class="meta">
+</p>
+</div>
+</div><dl>
+<div><dt>Asientos</dt><dd id="res-asientos">Ninguno</dd>
+</div>
+<div><dt>Entradas</dt><dd id="res-cantidad">0</dd>
+</div>
+<div><dt>Precio unitario</dt><dd id="res-precio">$0.00</dd>
+</div>
+<div class="total"><dt>Total</dt><dd id="res-total">$0.00</dd>
+</div></dl><button class="btn primary full" id="confirmar" disabled>Confirmar reserva</button>
+<p id="res-msg" class="status" role="status">
+</p>
+<p class="meta small">Reserva de demostración, guardada en este navegador.</p>
+</aside>
+</div>
+<section class="panel history">
+<div class="section-head">
+<h2>Mis reservas</h2><button class="btn outline" id="borrar-reservas">Limpiar historial</button>
+</div>
+<div id="historial">
+</div>
+</section>
+</section>
+</main>
+<footer>
+<div class="footer-inner">
+<div><a class="brand" href="index.html">Cine<span>Verse</span></a>
+<p>Tu próxima historia comienza aquí.</p>
+</div>
+<div><strong>Proyecto académico</strong>
+<p>Elkin Stuard Navas Maruri<br>Nayeli Yamilet Briones Mazamba</p>
+</div>
+<div><strong>Desarrollo de Aplicaciones Web</strong>
+<p>Universidad de Guayaquil · 2026<br>Películas y reservas ficticias.</p>
+</div>
+</div>
+</footer>
+<script src="js/peliculas.js"></script><script src="js/app.js"></script>
+</body>
+</html>

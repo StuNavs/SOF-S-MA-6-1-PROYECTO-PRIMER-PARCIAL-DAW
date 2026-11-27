@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cartelera | CineVerse</title><meta name="description" content="Cartelera de cine interactiva, proyecto académico."><link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="cartelera">
+<header class="header">
+<div class="nav-wrap"><a class="brand" href="index.html"><span class="brand-icon">▶</span>Cine<span>Verse</span></a><button id="menu" class="icon-btn menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<nav id="nav" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="cartelera.html" aria-current="page">Cartelera</a><a href="reservas.html">Reservas</a><a href="favoritos.html">Favoritos</a><a href="contacto.html">Contacto</a>
+</nav><button id="tema" class="icon-btn" aria-label="Cambiar tema" title="Cambiar tema">☀</button>
+</div>
+</header>
+<main>
+<section class="wrap section page-top"><span class="eyebrow">PELÍCULAS</span>
+<h1>Cartelera</h1>
+<p class="lead">Explora nuestras seis historias originales y encuentra tu próxima función.</p>
+<div class="filter-bar">
+<div><label for="buscar">Buscar película</label><input type="search" id="buscar" placeholder="Ej. Órbita cero">
+</div>
+<div><label for="genero">Género</label><select id="genero"><option value="">Todos los géneros</option></select>
+</div>
+<div><label for="orden">Orden</label><select id="orden"><option value="default">Destacadas</option><option value="precio">Menor precio</option><option value="nombre">Nombre A-Z</option></select>
+</div>
+</div>
+<p id="cantidad" class="meta" aria-live="polite">
+</p>
+<div id="catalogo" class="movie-grid">
+</div>
+</section><dialog id="detalle"><button class="icon-btn close" id="cerrar" aria-label="Cerrar">×</button>
+<div id="detalle-contenido">
+</div></dialog>
+</main>
+<footer>
+<div class="footer-inner">
+<div><a class="brand" href="index.html">Cine<span>Verse</span></a>
+<p>Tu próxima historia comienza aquí.</p>
+</div>
+<div><strong>Proyecto académico</strong>
+<p>Elkin Stuard Navas Maruri<br>Nayeli Yamilet Briones Mazamba</p>
+</div>
+<div><strong>Desarrollo de Aplicaciones Web</strong>
+<p>Universidad de Guayaquil · 2026<br>Películas y reservas ficticias.</p>
+</div>
+</div>
+</footer>
+<script src="js/peliculas.js"></script><script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Contacto | CineVerse</title><meta name="description" content="Cartelera de cine interactiva, proyecto académico."><link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="contacto">
+<header class="header">
+<div class="nav-wrap"><a class="brand" href="index.html"><span class="brand-icon">▶</span>Cine<span>Verse</span></a><button id="menu" class="icon-btn menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<nav id="nav" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="cartelera.html">Cartelera</a><a href="reservas.html">Reservas</a><a href="favoritos.html">Favoritos</a><a href="contacto.html" aria-current="page">Contacto</a>
+</nav><button id="tema" class="icon-btn" aria-label="Cambiar tema" title="Cambiar tema">☀</button>
+</div>
+</header>
+<main>
+<section class="wrap section page-top"><span class="eyebrow">ESTAMOS PARA AYUDAR</span>
+<h1>Contacto</h1>
+<p class="lead">¿Tienes una pregunta sobre la cartelera o el sitio?</p>
+<div class="contact-layout">
+<section class="panel">
+<h2>Escríbenos</h2>
+<form id="contacto" novalidate>
+<div class="form-grid">
+<div><label for="nombre">Nombre completo</label><input id="nombre" name="nombre" autocomplete="name" required minlength="3" placeholder="Tu nombre"><small class="error" id="err-nombre"></small>
+</div>
+<div><label for="email">Correo electrónico</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="correo@ejemplo.com"><small class="error" id="err-email"></small>
+</div>
+</div><label for="asunto">Asunto</label><select id="asunto" name="asunto" required><option value="">Selecciona un asunto</option><option>Cartelera</option><option>Reservas</option><option>Sugerencia</option></select><small class="error" id="err-asunto"></small><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" rows="5" required minlength="10" maxlength="500" placeholder="Cuéntanos cómo podemos ayudarte"></textarea><small class="error" id="err-mensaje"></small>
+<p class="meta small">Este formulario valida y guarda la consulta localmente. No envía correos.</p><button type="submit" class="btn primary">Guardar consulta</button>
+<p id="contacto-msg" class="status" role="status">
+</p>
+</form>
+</section>
+<section class="panel">
+<h2>Preguntas frecuentes</h2>
+<details open><summary>¿Las reservas son reales?</summary>
+<p>No. CineVerse es un proyecto académico con películas y funciones ficticias.</p>
+</details>
+<details><summary>¿Puedo elegir varios asientos?</summary>
+<p>Sí, puedes seleccionar hasta seis asientos disponibles en una función.</p>
+</details>
+<details><summary>¿Dónde se guardan mis favoritas?</summary>
+<p>En el almacenamiento local de tu navegador.</p>
+</details>
+<details><summary>¿Se puede usar desde el celular?</summary>
+<p>Sí, el diseño se adapta a diferentes tamaños de pantalla.</p>
+</details>
+</section>
+</div>
+</section>
+</main>
+<footer>
+<div class="footer-inner">
+<div><a class="brand" href="index.html">Cine<span>Verse</span></a>
+<p>Tu próxima historia comienza aquí.</p>
+</div>
+<div><strong>Proyecto académico</strong>
+<p>Elkin Stuard Navas Maruri<br>Nayeli Yamilet Briones Mazamba</p>
+</div>
+<div><strong>Desarrollo de Aplicaciones Web</strong>
+<p>Universidad de Guayaquil · 2026<br>Películas y reservas ficticias.</p>
+</div>
+</div>
+</footer>
+<script src="js/peliculas.js"></script><script src="js/app.js"></script>
+</body>
+</html>
